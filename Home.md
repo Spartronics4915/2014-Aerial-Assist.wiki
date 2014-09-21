@@ -10,3 +10,4 @@ Important articles:
 * [Placeholder Code](https://github.com/Spartronics4915/2014-Aerial-Assist/wiki/Classes-with-Placeholder-Code)
 * [Testing Operations for Intake and Ejection](https://github.com/Spartronics4915/2014-Aerial-Assist/wiki/Testing-Operations-for-Intake-Ejecting)  
 * [Competition Checklist](https://github.com/Spartronics4915/2014-Aerial-Assist/wiki/Competition-Checklist)
+* [WPI Libraries](http://wpilib.screenstepslive.com/s/3120)
