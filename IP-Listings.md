@@ -23,3 +23,12 @@
 10.49.15.222 -- Ben D.  
 10.49.15.99 -- Binnur  
 10.49.15.88 -- Ben W. 
+
+***  
+
+To change IP on Windows computers: [Preparing your control system](http://wpilib.screenstepslive.com/s/3120/m/8559/l/98341-preparing-your-control-system-for-competition)  
+Follow the steps to set the IP address to your chosen address.  
+
+To change IP on Mac computers: Click "Open Network Preferences" under the wifi settings. Click "Advanced". Click "TCP/IP". Set Configure IPv4 to "Manually" to be able to set your custom IP in "IPv4 Address".
+
+To change IP on Linux computers: You're on your own.
