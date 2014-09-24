@@ -5,4 +5,15 @@ The main branch of this repository should contain compilable, functioning code. 
 Development should be considered to fall under the "Fork & Pull" method, which you can read about at the link above. Other developers will be added as contributors to the main repository, but feature changes **must** be issued through pull requests to allow for pre-merge discussion by the whole development team.
 
 
-![Understanding Git Diagram](http://assets.osteele.com/images/2008/git-transport.png)
+![Understanding Git Diagram](http://assets.osteele.com/images/2008/git-transport.png)  
+
+
+***
+  
+git tag (-a //makes annotated tag) 'tag name'
+  
+Every important version number change should be tagged so that it is possible to return to that point.  
+
+git checkout 'tag name'  
+
+Returns you to the state that the tag was made in.
