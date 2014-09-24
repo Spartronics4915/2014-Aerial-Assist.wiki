@@ -2,8 +2,8 @@
 10.49.15.2 -- cRio (the robot)  
 10.49.15.3 -- Reserved for system  
 10.49.15.4 -- Reserved for system  
-10.49.15.5 -- Drive station (the classmate)  
-10.49.15.6 -- Reserved for system  
+10.49.15.5 -- Driver station (the classmate)  
+10.49.15.6 -- Backup Driver Station (secondary classmate)  
 10.49.15.7 -- Reserved for system  
 10.49.15.8 -- Reserved for system  
 10.49.15.9 -- Reserved for system  
