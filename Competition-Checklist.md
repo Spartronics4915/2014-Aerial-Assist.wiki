@@ -9,6 +9,8 @@ prior FIRST written permission. No radios allowed on the OPERATOR CONSOLE or in 
 [-] Confirm Pneumatics Operation – With no pressure in system, compressor should start when robot is enabled.  
 * Compressor should stop automatically at ~120 psi under cRIO control. <R79-82, R88>  
 * Main Pressure ≤ 120 psi <R81, R87> and Working Pressure ≤ 60 psi <R82 & R86>  
+
+  
 [-] Robot Signal Light - The Robot Signal Light (RSL) from the KOP must be visible from 3 ft in front of the robot, and be plugged into
 the RSL port on one of the Digital Sidecars (DSC). Confirm that the RSL flashes in sync with DSC. Confirm Jumper. <R63>  
 [-] Battery Voltage Monitoring – the DS must display a battery voltage as monitored by analog module in slot 1. <R70>  
