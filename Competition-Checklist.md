@@ -15,7 +15,7 @@ prior FIRST written permission. No radios allowed on the OPERATOR CONSOLE or in 
 the RSL port on one of the Digital Sidecars (DSC). Confirm that the RSL flashes in sync with DSC. Confirm Jumper. <R63>  
 [-] Battery Voltage Monitoring – the DS must display a battery voltage as monitored by analog module in slot 1. <R70>  
 [-] Team Configuration – DAP-1522 programmed at kiosk for this event, Driver Station shows correct team number. <R59>  
-[-] Firmware Versions - The cRIO image (FRC_2014_v52, <R54>) and DS (01.04.14.00, <R91>) and Jaguar firmware (Grey-101 & Black-107, <R67>) must be up-to-date.  
+[-] Firmware Versions - The cRIO image (FRC_2014_v52, <R54>) and DS (01.04.14.00, <R91>) and Jaguar firmware (Grey-101 & Black-107, <R67>) must be up-to-date. (To update the cRIO, [re-image](http://wpilib.screenstepslive.com/s/3120/m/8559/l/89727-imaging-your-crio) it.)  
 [-] Power Off – remove power from the robot, confirm all LEDs are off, actuate pneumatic vent plug valve and confirm that all pressure is vented and all gauges read 0 psi pressure. <R89>  
 [-] Operator Console is less than 60” x 14”. May have velcro to secure to Driver’s Station shelf. <R94>  
     
