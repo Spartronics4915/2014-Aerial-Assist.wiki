@@ -7,10 +7,10 @@ Power On Check (Driver Station must be tethered to the Robot)
 [-] Unauthorized Wireless Communication – no wireless communication to/from ROBOT or OPERATOR CONSOLE without
 prior FIRST written permission. No radios allowed on the OPERATOR CONSOLE or in the pit <R61, R95 >  
 [-] Confirm Pneumatics Operation – With no pressure in system, compressor should start when robot is enabled.  
-o Compressor should stop automatically at ~120 psi under cRIO control. <R79-82, R88>  
-o Main Pressure ≤ 120 psi <R81, R87> and Working Pressure ≤ 60 psi <R82 & R86>  
-[-] Robot Signal Light - The Robot Signal Light from the KOP must be visible from 3 ft in front of the robot, and be plugged into
-the RSL port on one of the Digital Sidecars. Confirm that the RSL flashes in sync with DSC. Confirm Jumper. <R63>  
+* Compressor should stop automatically at ~120 psi under cRIO control. <R79-82, R88>  
+* Main Pressure ≤ 120 psi <R81, R87> and Working Pressure ≤ 60 psi <R82 & R86>  
+[-] Robot Signal Light - The Robot Signal Light (RSL) from the KOP must be visible from 3 ft in front of the robot, and be plugged into
+the RSL port on one of the Digital Sidecars (DSC). Confirm that the RSL flashes in sync with DSC. Confirm Jumper. <R63>  
 [-] Battery Voltage Monitoring – the DS must display a battery voltage as monitored by analog module in slot 1. <R70>  
 [-] Team Configuration – DAP-1522 programmed at kiosk for this event, Driver Station shows correct team number. <R59>  
 [-] Firmware Versions - The cRIO image (FRC_2014_v52, <R54>) and DS (01.04.14.00, <R91>) and Jaguar firmware (Grey-101 & Black-107, <R67>) must be up-to-date.  
