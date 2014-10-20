@@ -60,6 +60,6 @@ You will also need to modify the ini file to get the SmartDashboard to run while
 To add anything (such as a camera) in the SmartDashboard, go to view, then add and select what you would like to add.
 
 ## Configuring D-Link  
-Follow these directions explicitly if you want everything to work. DON'T switch the d-link back to bridge mode - it should be in AP 2.4 GHz (the physical switch on the d-link that is)  
+Follow these directions explicitly if you want everything to work. Make sure that the password is set to 'password'. DON'T switch the d-link back to bridge mode - it should be in AP 2.4 GHz (the physical switch on the d-link that is)  
 
 Instructions: [http://wpilib.screenstepslive.com/s/3120/m/8559/l/91405-programming-your-radio-for-home-use#!prettyPhoto](http://wpilib.screenstepslive.com/s/3120/m/8559/l/91405-programming-your-radio-for-home-use#!prettyPhoto)
