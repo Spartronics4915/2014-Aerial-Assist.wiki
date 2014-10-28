@@ -1,4 +1,4 @@
-Welcome to the bainbridgefirst wiki!
+Welcome to the Spartronics' 2014 Aerial Assist wiki!
 
 Important articles:
 * [Git Workflow](https://github.com/Spartronics4915/2014-Aerial-Assist/wiki/Workflow)
