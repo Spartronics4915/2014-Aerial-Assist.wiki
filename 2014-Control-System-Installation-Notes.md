@@ -20,6 +20,7 @@ Our classmate is installed with the DEV system. This process creates two user ac
 
 ## Step 1a: Validating Microsoft Windows
 After some research, we found the fix through the [2014 FRC KOPs](http://www.usfirst.org/roboticsprograms/frc/control-system) site. Download, extract and run Windows 7 Activation files. **IMPORTANT: If activation is unsuccessful, run the Activate.bat file!** 
+New link: http://archive.usfirst.org/roboticsprograms/frc/control-system
 
 ## Step 1b: Updating Microsoft Windows
 At this point, start the update process and go to bed! When update is complete, classmate will reboot. Log into Developer account to complete the updates. If you log into Driver account, you maybe repeating some of the update steps!
